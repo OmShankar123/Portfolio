@@ -21,8 +21,8 @@ A high-performance, professional portfolio and automated ATS-optimized resume ge
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/OmShankar123/Portfolio-NextGen.git
-   cd Portfolio-NextGen
+   git clone https://github.com/OmShankar123/Portfolio.git
+   cd Portfolio
    ```
 
 2. **Install dependencies**:
