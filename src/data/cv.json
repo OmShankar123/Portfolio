@@ -1,0 +1,141 @@
+{
+  "personal": {
+    "name": "Om Shankar Shah",
+    "role": "React Native Developer",
+    "bio": "Highly skilled React Native Developer specializing in building high-performance, scalable mobile architectures. Proven track record of architecting diverse production-grade solutions—from high-traffic Taxi Booking platforms to complex E-commerce and Healthcare systems—focusing on fluid 60fps user experiences and robust monetization strategies.",
+    "location": "Mohali, Punjab, India",
+    "email": "osinghania123@gmail.com",
+    "phone": "+917409120711",
+    "socials": [
+      {
+        "platform": "LinkedIn",
+        "url": "https://www.linkedin.com/in/om-shankar-shah-699857192",
+        "label": "LinkedIn"
+      },
+      {
+        "platform": "GitHub",
+        "url": "https://github.com/OmShankar123",
+        "label": "GitHub"
+      }
+    ]
+  },
+  "skills": [
+    { "name": "React Native", "level": 95, "category": "Frontend" },
+    { "name": "Redux / RTK Query", "level": 92, "category": "State Management" },
+    { "name": "Zustand", "level": 90, "category": "State Management" },
+    { "name": "JavaScript / HTML / CSS", "level": 94, "category": "Languages" },
+    { "name": "TypeScript", "level": 95, "category": "Languages" },
+    { "name": "In-app Purchase", "level": 88, "category": "Mobile Dev" },
+    { "name": "Animation", "level": 90, "category": "UI/UX" },
+    { "name": "Firebase", "level": 85, "category": "Backend" },
+    { "name": "Git", "level": 92, "category": "Tools" },
+    { "name": "Google Analytics", "level": 85, "category": "Analytics" },
+    { "name": "Teamwork", "level": 95, "category": "Soft Skills" }
+  ],
+  "experience": [
+    {
+      "company": "Itechnolabs software PVT LTD",
+      "position": "React native developer",
+      "duration": "10/2024 - Present",
+      "location": "Mohali, India",
+      "description": "Developing multiple production-grade mobile applications with a focus on clean UI, performance, and secure data handling.",
+      "highlights": [
+        "Architected and delivered diverse production-grade mobile solutions, including high-traffic Taxi Booking, E-commerce, and Healthcare platforms.",
+        "Implemented robust monetization strategies by integrating subscription-based in-app purchases and secure payment gateways for large-scale dating and ordering apps.",
+        "Ensured elite application performance and scalability by optimizing complex data-handling patterns and building fluid, high-performance UI components."
+      ]
+    },
+    {
+      "company": "Fanmade11 fantasy sports private limited",
+      "position": "Software Development Engineer",
+      "duration": "06/2024 - 07/2024",
+      "location": "India",
+      "description": "Contributed to high-traffic sports and gaming applications, improving UI and overall user experience.",
+      "highlights": [
+        "Contributed to ScoresNow, Justice Poker, and League11 applications.",
+        "Collaborated with cross-functional teams to implement user-friendly interfaces.",
+        "Maintained app stability while delivering incremental enhancements across iOS and Android."
+      ]
+    },
+    {
+      "company": "Goldfish Information Technologies Pvt Ltd",
+      "position": "React Native Developer",
+      "duration": "05/2023 - 04/2024",
+      "location": "India",
+      "description": "Led the development of React Native applications across the entire software development lifecycle.",
+      "highlights": [
+        "Created highly responsive and visually appealing mobile applications from scratch.",
+        "Integrated push notification functionalities and Google Analytics for in-depth analysis.",
+        "Active participation in code reviews and team-based performance optimization."
+      ]
+    },
+    {
+      "company": "Mobiloite Technologies Pvt Ltd",
+      "position": "React Native Intern",
+      "duration": "02/2022 - 06/2022",
+      "location": "New Delhi, India",
+      "description": "Assisted in the development of mobile applications, focusing on UI/UX design and troubleshooting.",
+      "highlights": [
+        "Focus on UI/UX design and functional implementation for mobile apps.",
+        "Collaborated with developers to troubleshoot and optimize existing codebases."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "react-native-google-calendar-view",
+      "description": "A high-performance, fully customizable Google Calendar-style scheduler for React Native. Author of this NPM package which supports Day, Week, and Month views with 60fps animations and intelligent event overlap handling.",
+      "tech": ["React Native", "Reanimated", "TypeScript", "NPM Package"],
+      "link": "https://www.npmjs.com/package/react-native-google-calendar-view",
+      "featured": true
+    },
+    {
+      "title": "Chaufaer",
+      "description": "A comprehensive taxi booking application with multi-role architecture (Driver/Customer - Individual/Business). Features role-specific booking, scheduling, and calendar views.",
+      "tech": ["React Native", "Google Maps API", "Scheduling", "Tracking"],
+      "link": "#"
+    },
+    {
+      "title": "Food Ordering App",
+      "description": "White-label food ordering solution with Square payment SDK integration and real-time order tracking using WebSockets.",
+      "tech": ["React Native", "Square SDK", "WebSockets"],
+      "link": "#"
+    },
+    {
+      "title": "Dating App",
+      "description": "Complete dating solution featuring swipe matching, real-time chat, and premium subscription-based features.",
+      "tech": ["React Native", "In-app Purchase", "Real-time Chat"],
+      "link": "#"
+    },
+    {
+      "title": "Health App",
+      "description": "Wellness app integrating with Health Connect, Google Fit, and Health Fit to visualize health data with animated graphs.",
+      "tech": ["React Native", "Health Connect", "Animated Graphs"],
+      "link": "#"
+    },
+    {
+      "title": "4moles Golf",
+      "description": "Golf slot booking app with social interaction, advanced scoring, and course mapping features.",
+      "tech": ["React Native", "Mapping", "Social Features"],
+      "link": "#"
+    }
+  ],
+  "education": [
+    {
+      "school": "Tula's Institute Dehradun",
+      "degree": "B.tech (CSE)",
+      "year": "2022",
+      "note": "74.45%"
+    },
+    {
+      "school": "Softech college",
+      "degree": "12th Grade",
+      "year": "2018",
+      "note": "62.7%"
+    }
+  ],
+  "achievements": [
+    "Gold badges on HackerRank for Problem Solving"
+  ],
+  "languages": [ "English", "Hindi", "Nepali" ]
+}
