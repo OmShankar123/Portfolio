@@ -17,7 +17,20 @@ export default function Hero() {
         <p className="hero-bio">{data.personal.bio}</p>
         
         <div className="cta-container">
-          <a href="#projects" className="btn primary">View Projects</a>
+          <a 
+            href="#projects" 
+            className="btn primary"
+            onClick={(e) => {
+              e.preventDefault();
+              const el = document.querySelector('#projects');
+              if (el) {
+                const top = el.getBoundingClientRect().top + window.pageYOffset - 80;
+                window.scrollTo({ top, behavior: 'smooth' });
+              }
+            }}
+          >
+            View Projects
+          </a>
           <Link to="/resume" className="btn secondary">Get Resume</Link>
         </div>
       </motion.div>

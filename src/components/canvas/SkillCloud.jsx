@@ -20,7 +20,7 @@ function Word({ children, ...props }) {
   
   useFrame(() => {
     ref.current.quaternion.copy(quatObj)
-    ref.current.material.color.lerp(colorObj.set(hovered ? '#00f2ff' : '#ffffff'), 0.1)
+    ref.current.material.color.lerp(colorObj.set(hovered ? '#00f2ff' : '#666666'), 0.1)
   })
 
   return (
