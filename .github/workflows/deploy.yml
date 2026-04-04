@@ -15,20 +15,16 @@ jobs:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
 
-      - name: Install and Build 🔧
-        run: |
-          npm install
-          npm run build
-
       - name: Generate PDF Resume 📄
         run: |
+          npm run build
           # Start the preview server in the background
-          npm run preview &
+          npm run dev &
           # Wait for the server to be ready
-          npx wait-on http://localhost:4173/resume
+          sleep 10
           # Generate the PDF
-          node scripts/generate-pdf.js http://localhost:4173/resume
-          # Re-build to include the generated PDF in the dist folder
+          node scripts/generate-pdf.js
+          # Final build to include the generated PDF
           npm run build
 
       - name: Deploy to GitHub Pages 🚀
