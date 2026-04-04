@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react'
+import { Link } from 'react-router-dom'
 import data from '../data/cv.json'
-import { Download, Globe, Mail, MapPin, Phone, Award, Languages } from 'lucide-react'
+import { Download, Globe, Mail, MapPin, Phone, ArrowLeft } from 'lucide-react'
 import './Resume.css'
 
 export default function Resume() {
@@ -11,12 +12,20 @@ export default function Resume() {
   return (
     <div className="resume-page">
       <div className="resume-container">
+        
+        {/* Navigation for web view */}
+        <div className="resume-nav no-print">
+          <Link to="/" className="back-link">
+            <ArrowLeft size={18} />
+            Back to Portfolio
+          </Link>
+        </div>
 
         {/* ── HEADER ── */}
         <header className="resume-header">
           <div className="resume-header-top">
             <h1>{data.personal.name}</h1>
-            <a href="/resume.pdf" download="OmShankarReactNative.pdf" className="resume-download-btn no-print">
+            <a href="./resume.pdf" download="OmShankarReactNative.pdf" className="resume-download-btn no-print">
               <Download size={16} />
               Download PDF
             </a>

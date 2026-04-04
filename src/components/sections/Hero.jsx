@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import data from '../../data/cv.json'
 
 export default function Hero() {
@@ -16,7 +17,7 @@ export default function Hero() {
         
         <div className="cta-container">
           <a href="#projects" className="btn primary">View Projects</a>
-          <a href="/resume" className="btn secondary">Get Resume</a>
+          <Link to="/resume" className="btn secondary">Get Resume</Link>
         </div>
       </motion.div>
 
