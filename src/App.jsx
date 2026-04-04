@@ -3,8 +3,10 @@ import data from "./data/cv.json";
 import Scene from "./components/canvas/Scene";
 import Hero from "./components/sections/Hero";
 import About from "./components/sections/About";
+import Experience from "./components/sections/Experience";
 import Projects from "./components/sections/Projects";
 import Contact from "./components/sections/Contact";
+import Navbar from "./components/sections/Navbar";
 import { motion, AnimatePresence } from "framer-motion";
 import "./App.css";
 
@@ -41,10 +43,12 @@ function App() {
       </AnimatePresence>
 
       <Scene />
+      <Navbar />
 
       <main className="content">
         <Hero />
         <About />
+        <Experience />
         <Projects />
         <Contact />
       </main>

@@ -5,10 +5,16 @@ import SkillCloud from './SkillCloud'
 
 export default function Scene() {
   return (
-    <div style={{ position: 'fixed', top: 0, left: 0, width: '100%', height: '100vh', zIndex: -1 }}>
+    <div style={{ position: 'fixed', top: 0, left: 0, width: '100%', height: '100vh', zIndex: -1, background: '#050505' }}>
       <Canvas
         camera={{ position: [0, 0, 5], fov: 75 }}
-        gl={{ antialias: true, alpha: true }}
+        gl={{ 
+          antialias: true, 
+          alpha: true,
+          powerPreference: "high-performance",
+          stencil: false
+        }}
+        dpr={[1, 2]}
       >
         <Suspense fallback={null}>
           <Environment preset="city" />

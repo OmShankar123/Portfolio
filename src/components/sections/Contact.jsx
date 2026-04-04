@@ -3,7 +3,7 @@ import data from '../../data/cv.json'
 
 export default function Contact() {
   return (
-    <section className="contact">
+    <section className="contact" id="contact">
       <motion.div
         initial={{ opacity: 0, y: 50 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -29,50 +29,6 @@ export default function Contact() {
         </div>
       </motion.div>
 
-      <style jsx>{`
-        .contact {
-          text-align: center;
-          padding-bottom: 200px;
-        }
-
-        .section-title {
-          font-size: 3rem;
-          margin-bottom: 3rem;
-          color: var(--accent-color);
-        }
-
-        .contact-container {
-          max-width: 600px;
-          margin: 0 auto;
-          padding: 4rem;
-        }
-
-        .contact-text {
-          font-size: 1.2rem;
-          color: var(--text-dim);
-          line-height: 1.6;
-          margin-bottom: 3rem;
-        }
-
-        .contact-links {
-          display: flex;
-          flex-wrap: wrap;
-          gap: 2rem;
-          justify-content: center;
-          align-items: center;
-        }
-
-        .social-link {
-          color: var(--text-dim);
-          text-decoration: none;
-          font-family: var(--font-mono);
-          transition: 0.3s;
-        }
-
-        .social-link:hover {
-          color: var(--accent-color);
-        }
-      `}</style>
     </section>
   )
 }

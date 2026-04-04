@@ -5,7 +5,8 @@ import * as THREE from 'three'
 import data from '../../data/cv.json'
 
 function Word({ children, ...props }) {
-  const color = new THREE.Color()
+  const colorObj = useMemo(() => new THREE.Color(), [])
+  const quatObj = useMemo(() => new THREE.Quaternion(), [])
   const fontProps = {
     fontSize: 0.35,
     letterSpacing: -0.05,
@@ -18,8 +19,8 @@ function Word({ children, ...props }) {
   const out = () => setHovered(false)
   
   useFrame(() => {
-    ref.current.quaternion.copy(new THREE.Quaternion())
-    ref.current.material.color.lerp(color.set(hovered ? '#00f2ff' : '#ffffff'), 0.1)
+    ref.current.quaternion.copy(quatObj)
+    ref.current.material.color.lerp(colorObj.set(hovered ? '#00f2ff' : '#ffffff'), 0.1)
   })
 
   return (

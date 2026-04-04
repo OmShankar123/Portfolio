@@ -29,70 +29,14 @@ export default function Projects() {
                 <span key={i} className="tech-tag">{t}</span>
               ))}
             </div>
-            <a href={project.link} className="project-link" target="_blank" rel="noopener noreferrer">
-              View Source ↗
-            </a>
+            {project.link && project.link !== "#" && (
+              <a href={project.link} className="project-link" target="_blank" rel="noopener noreferrer">
+                View Source ↗
+              </a>
+            )}
           </motion.div>
         ))}
       </div>
-
-      <style jsx>{`
-        .projects {
-          background: rgba(0,0,0,0.3);
-        }
-
-        .section-title {
-          font-size: 3rem;
-          margin-bottom: 4rem;
-          color: var(--accent-color);
-        }
-
-        .projects-grid {
-          display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-          gap: 2rem;
-        }
-
-        .project-title {
-            margin-bottom: 1rem;
-            color: #fff;
-            font-size: 1.5rem;
-        }
-
-        .project-desc {
-          color: var(--text-dim);
-          line-height: 1.6;
-          margin-bottom: 1.5rem;
-        }
-
-        .tech-tags {
-          display: flex;
-          flex-wrap: wrap;
-          gap: 0.5rem;
-          margin-bottom: 2rem;
-        }
-
-        .tech-tag {
-          font-family: var(--font-mono);
-          font-size: 0.75rem;
-          background: var(--accent-alt);
-          color: #fff;
-          padding: 0.25rem 0.75rem;
-          border-radius: 4px;
-        }
-
-        .project-link {
-          color: var(--accent-color);
-          text-decoration: none;
-          font-family: var(--font-mono);
-          font-weight: bold;
-          font-size: 0.9rem;
-        }
-
-        .project-link:hover {
-          text-decoration: underline;
-        }
-      `}</style>
     </section>
   )
 }
