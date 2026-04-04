@@ -1,4 +1,4 @@
-# Om Shankar Shah - Next-Gen 3D Portfolio & ATS Resume Generator
+# Om Shankar Shah - Professional Portfolio & ATS Resume Generator
 
 A high-performance, professional portfolio and automated ATS-optimized resume generator built with **React**, **Three.js**, and **Playwright**.
 
