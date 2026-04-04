@@ -5,16 +5,21 @@ import App from './App'
 import Resume from './pages/Resume'
 import './index.css'
 
-const router = createBrowserRouter([
+const router = createBrowserRouter(
+  [
+    {
+      path: "/",
+      element: <App />,
+    },
+    {
+      path: "/resume",
+      element: <Resume />,
+    },
+  ],
   {
-    path: "/",
-    element: <App />,
+    basename: import.meta.env.BASE_URL,
   },
-  {
-    path: "/resume",
-    element: <Resume />,
-  },
-])
+);
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
