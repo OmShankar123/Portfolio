@@ -7,24 +7,20 @@ export default function Contact() {
       <motion.div
         initial={{ opacity: 0, y: 50 }}
         whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.8 }}
         style={{ width: '100%' }}
       >
-        <h2 className="section-title">Get In Touch</h2>
-        <div className="contact-container glass-card">
-          <p className="contact-text">
-            I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
-          </p>
-          
+        <span className="section-label">06 / Contact</span>
+        <h2 className="contact-lead">Have a project or role in mind? Let's talk.</h2>
+        <div>
+          <a href={`mailto:${data.personal.email}`} className="contact-email">{data.personal.email}</a>
           <div className="contact-links">
             {data.personal.socials.map((social, i) => (
               <a key={i} href={social.url} className="social-link" target="_blank" rel="noopener noreferrer">
                 {social.platform}
               </a>
             ))}
-            <a href={`mailto:${data.personal.email}`} className="btn primary">
-              Email Me
-            </a>
           </div>
         </div>
       </motion.div>

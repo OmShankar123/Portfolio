@@ -23,7 +23,7 @@ async function generatePDF() {
   console.log('📝 HTML template built...');
 
   // 4. Launch Playwright and print to PDF
-  const browser = await chromium.launch();
+  const browser = await chromium.launch().catch(() => chromium.launch({ channel: 'chrome' }));
   const page = await browser.newPage();
 
   // Load as file:// URL — no server needed

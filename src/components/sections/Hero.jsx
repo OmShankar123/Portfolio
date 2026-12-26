@@ -1,19 +1,36 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import data from '../../data/cv.json'
+import Typewriter from '../ui/Typewriter'
+import CodeCard from '../ui/CodeCard'
 
 export default function Hero() {
   return (
     <section className="hero" id="hero">
       <motion.div
-        className="hero-content glass-hero"
-        initial={{ opacity: 0, y: 50 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1, ease: "easeOut" }}
+        className="hero-content"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.6 }}
       >
-        <span className="accent-text">Hello, I'm</span>
-        <h1 className="hero-title">{data.personal.name}</h1>
-        <h2 className="hero-role">{data.personal.role}</h2>
+        <span className="hero-status">Open to new opportunities</span>
+        <h1 className="hero-title" aria-label={data.personal.name}>
+          {data.personal.name.split(' ').map((word, i) => (
+            <span key={i} className="word-mask" aria-hidden="true">
+              <motion.span
+                className="word"
+                initial={{ y: '110%' }}
+                animate={{ y: 0 }}
+                transition={{ duration: 0.8, delay: 0.15 + i * 0.12, ease: [0.22, 1, 0.36, 1] }}
+              >
+                {word}
+              </motion.span>
+            </span>
+          ))}
+        </h1>
+        <h2 className="hero-role">
+          <Typewriter words={[data.personal.role, 'React & Next.js Developer', 'AI-assisted Builder']} />
+        </h2>
         <p className="hero-bio">{data.personal.bio}</p>
         
         <div className="cta-container">
@@ -34,23 +51,7 @@ export default function Hero() {
           <Link to="/resume" className="btn secondary">Get Resume</Link>
         </div>
       </motion.div>
-
-      {/* Scroll Indicator */}
-      <motion.div 
-        className="scroll-indicator"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 2, duration: 1 }}
-      >
-        <div className="mouse">
-          <div className="wheel"></div>
-        </div>
-        <div className="arrow">
-          <span></span>
-          <span></span>
-        </div>
-      </motion.div>
-
+      <CodeCard />
     </section>
   )
 }

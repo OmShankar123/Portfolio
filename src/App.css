@@ -5,33 +5,25 @@
 
 .loader {
   position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
+  inset: 0;
   background: var(--bg-color);
-  z-index: 1000;
+  z-index: 1100;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
 .loader-content h1 {
-  font-size: 3rem;
-  margin-bottom: 2rem;
-  background: linear-gradient(to right, var(--accent-color), var(--accent-alt));
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  width: 100%;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  margin-bottom: 1.5rem;
   text-align: center;
 }
 
 .progress-bar {
-  width: 300px;
-  height: 2px;
-  background: rgba(255, 255, 255, 0.1);
-  border-radius: 5px;
+  width: 220px;
+  height: 1px;
+  margin: 0 auto;
+  background: var(--line);
   overflow: hidden;
 }
 
@@ -46,16 +38,17 @@
 }
 
 .footer {
-  padding: 4rem 10%;
-  text-align: center;
+  position: relative;
+  z-index: 10;
+  padding: 2rem var(--gutter);
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
   color: var(--text-dim);
-  border-top: 1px solid var(--glass-border);
-  background: rgba(0, 0, 0, 0.5);
-  backdrop-filter: blur(10px);
-}
-
-@media (max-width: 768px) {
-  section {
-    padding: 80px 5%;
-  }
+  border-top: 1px solid var(--line);
 }

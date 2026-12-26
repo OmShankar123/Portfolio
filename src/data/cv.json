@@ -20,16 +20,22 @@
     ]
   },
   "skills": [
-    { "name": "React Native", "level": 95, "category": "Frontend" },
-    { "name": "Redux / RTK Query", "level": 92, "category": "State Management" },
-    { "name": "Zustand", "level": 90, "category": "State Management" },
+    { "name": "React Native", "level": 95, "category": "Frontend & Mobile" },
+    { "name": "React JS", "level": 92, "category": "Frontend & Mobile" },
+    { "name": "Next JS", "level": 85, "category": "Frontend & Mobile" },
+    { "name": "In-app Purchase", "level": 88, "category": "Frontend & Mobile" },
+    { "name": "Animation", "level": 90, "category": "Frontend & Mobile" },
+    { "name": "Claude / Claude Code", "level": 90, "category": "AI Tools" },
+    { "name": "Google Antigravity", "level": 85, "category": "AI Tools" },
+    { "name": "AI-Assisted Development", "level": 90, "category": "AI Tools" },
     { "name": "JavaScript / HTML / CSS", "level": 94, "category": "Languages" },
     { "name": "TypeScript", "level": 95, "category": "Languages" },
-    { "name": "In-app Purchase", "level": 88, "category": "Mobile Dev" },
-    { "name": "Animation", "level": 90, "category": "UI/UX" },
-    { "name": "Firebase", "level": 85, "category": "Backend" },
-    { "name": "Git", "level": 92, "category": "Tools" },
-    { "name": "Google Analytics", "level": 85, "category": "Analytics" },
+    { "name": "Redux / RTK Query", "level": 92, "category": "State & Backend" },
+    { "name": "Zustand", "level": 90, "category": "State & Backend" },
+    { "name": "Firebase", "level": 85, "category": "State & Backend" },
+    { "name": "Node.js (Beginner: REST APIs, AI-assisted)", "level": 40, "category": "State & Backend" },
+    { "name": "Git", "level": 92, "category": "Tools & Analytics" },
+    { "name": "Google Analytics", "level": 85, "category": "Tools & Analytics" },
     { "name": "Teamwork", "level": 95, "category": "Soft Skills" }
   ],
   "experience": [
@@ -90,6 +96,18 @@
       "featured": true
     },
     {
+      "title": "Elevyn",
+      "description": "AI-powered fitness app with personalized workouts, meal planning and calorie tracking, using on-device pose estimation (MediaPipe) for real-time workout form analysis.",
+      "tech": ["React Native", "Expo", "MediaPipe", "On-device ML"],
+      "link": "https://elevynofficialapp.com"
+    },
+    {
+      "title": "Mergata",
+      "description": "Community app for the Albanian diaspora covering border wait times, rideshares, jobs and housing, with geofencing and interactive border-crossing maps.",
+      "tech": ["React Native", "Expo", "Geofencing", "Maps"],
+      "link": "https://apps.apple.com/in/app/mergata/id6753675571"
+    },
+    {
       "title": "Chaufaer",
       "description": "A comprehensive taxi booking application with multi-role architecture (Driver/Customer - Individual/Business). Features role-specific booking, scheduling, and calendar views.",
       "tech": ["React Native", "Google Maps API", "Scheduling", "Tracking"],
@@ -103,8 +121,8 @@
     },
     {
       "title": "Dating App",
-      "description": "Complete dating solution featuring swipe matching, real-time chat, and premium subscription-based features.",
-      "tech": ["React Native", "In-app Purchase", "Real-time Chat"],
+      "description": "Complete dating solution featuring swipe matching, real-time chat, video calling, and premium subscription-based features.",
+      "tech": ["React Native", "In-app Purchase", "Real-time Chat", "Video Call"],
       "link": "#"
     },
     {

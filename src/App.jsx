@@ -3,11 +3,15 @@ import data from "./data/cv.json";
 import Scene from "./components/canvas/Scene";
 import Hero from "./components/sections/Hero";
 import About from "./components/sections/About";
+import Skills from "./components/sections/Skills";
+import Details from "./components/sections/Details";
 import Experience from "./components/sections/Experience";
 import Projects from "./components/sections/Projects";
 import Contact from "./components/sections/Contact";
 import Navbar from "./components/sections/Navbar";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, MotionConfig } from "framer-motion";
+import ScrollProgress from "./components/ui/ScrollProgress";
+import Marquee from "./components/ui/Marquee";
 import "./App.css";
 
 function App() {
@@ -19,6 +23,7 @@ function App() {
   }, []);
 
   return (
+    <MotionConfig reducedMotion="user">
     <div className="app-container">
       <AnimatePresence>
         {loading && (
@@ -42,21 +47,27 @@ function App() {
         )}
       </AnimatePresence>
 
+      <ScrollProgress />
       <Scene />
       <Navbar />
 
       <main className="content">
         <Hero />
+        <Marquee />
         <About />
+        <Skills />
         <Experience />
         <Projects />
+        <Details />
         <Contact />
       </main>
 
       <footer className="footer">
-        <p>© 2026. Built with ❤️ by {data.personal.name}</p>
+        <span>© 2026 {data.personal.name}</span>
+        <span>{data.personal.location}</span>
       </footer>
     </div>
+    </MotionConfig>
   );
 }
 

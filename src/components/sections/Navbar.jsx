@@ -6,6 +6,7 @@ import data from '../../data/cv.json'
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+  const [active, setActive] = useState('')
   const location = useLocation()
   const isHomePage = location.pathname === '/'
 
@@ -17,8 +18,20 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
+  useEffect(() => {
+    if (location.pathname !== '/') return
+    const ids = ['about', 'skills', 'experience', 'projects', 'contact']
+    const io = new IntersectionObserver(
+      (entries) => entries.forEach((e) => e.isIntersecting && setActive(e.target.id)),
+      { rootMargin: '-45% 0px -50% 0px' }
+    )
+    ids.forEach((id) => { const el = document.getElementById(id); if (el) io.observe(el) })
+    return () => io.disconnect()
+  }, [location.pathname])
+
   const navLinks = [
     { name: 'About', href: '#about' },
+    { name: 'Skills', href: '#skills' },
     { name: 'Experience', href: '#experience' },
     { name: 'Projects', href: '#projects' },
     { name: 'Contact', href: '#contact' },
@@ -51,7 +64,7 @@ export default function Navbar() {
               <a 
                 href={link.href} 
                 onClick={(e) => handleLinkClick(e, link.href)}
-                className="nav-link"
+                className={`nav-link ${active === link.href.slice(1) ? 'active' : ''}`}
               >
                 {link.name}
               </a>
