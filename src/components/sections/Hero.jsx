@@ -13,7 +13,7 @@ export default function Hero() {
         animate={{ opacity: 1 }}
         transition={{ duration: 0.6 }}
       >
-        <span className="hero-status">Open to new opportunities</span>
+        <span className="hero-status">Open to work · {data.personal.openTo.join(', ')}</span>
         <h1 className="hero-title" aria-label={data.personal.name}>
           {data.personal.name.split(' ').map((word, i) => (
             <span key={i} className="word-mask" aria-hidden="true">

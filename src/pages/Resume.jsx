@@ -47,6 +47,7 @@ export default function Resume() {
               </a>
             ))}
           </div>
+          <p className="resume-open">Open to work in {data.personal.openTo.join(', ')}</p>
         </header>
 
         {/* ── SUMMARY ── */}

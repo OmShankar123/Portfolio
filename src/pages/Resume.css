@@ -153,3 +153,5 @@ a.resume-contact-item:hover span { text-decoration: underline; }
   .resume-section-block { break-inside: auto; }
   .no-print { display: none !important; }
 }
+
+.resume-open { margin-top: 0.3rem; font-size: 0.95rem; font-style: italic; }

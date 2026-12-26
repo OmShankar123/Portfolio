@@ -35,7 +35,7 @@ export function buildResumeHtml(data) {
     <div class="entry">
       <div class="entry-header">
         <span><strong>${proj.title}</strong>, ${proj.tech.join(', ')}</span>
-        ${proj.link && proj.link !== '#' ? `<span class="date">${proj.link.replace('https://', '').replace('www.', '')}</span>` : ''}
+        ${proj.link && proj.link !== '#' ? `<a class="date link" href="${proj.link}">${proj.link.replace('https://', '').replace('www.', '')}</a>` : ''}
       </div>
       <ul><li>${proj.description}</li></ul>
     </div>
@@ -54,7 +54,7 @@ export function buildResumeHtml(data) {
   const languagesHtml = languages ? languages.join(', ') : '';
 
   const contactItems = [
-    personal.phone ? `<span>${personal.phone}</span>` : null,
+    personal.phone ? `<a href="tel:${personal.phone}">${personal.phone}</a>` : null,
     personal.email ? `<a href="mailto:${personal.email}">${personal.email}</a>` : null,
     ...personal.socials.map(s => `<a href="${s.url}">${s.platform === 'LinkedIn' ? 'LinkedIn' : s.url.replace('https://', '').replace('http://', '').replace('www.', '')}</a>`)
   ].filter(Boolean).join(' &nbsp;|&nbsp; ');
@@ -79,6 +79,7 @@ export function buildResumeHtml(data) {
     .header { text-align: center; }
     .header h1 { font-size: 26pt; font-weight: 400; line-height: 1.2; }
     .header .contact { font-size: 10pt; margin-top: 5pt; }
+    .header .open-to { font-size: 10pt; font-style: italic; margin-top: 2pt; }
 
     .section-title {
       font-size: 11.5pt;
@@ -95,6 +96,7 @@ export function buildResumeHtml(data) {
     .entry { margin-bottom: 7pt; page-break-inside: avoid; }
     .entry-header { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; margin-bottom: 2pt; }
     .date { white-space: nowrap; }
+    a.link { text-decoration: underline; }
     ul { padding-left: 12pt; }
     ul li { margin-bottom: 2.5pt; text-align: justify; }
   </style>
@@ -103,6 +105,7 @@ export function buildResumeHtml(data) {
     <div class="header">
       <h1>${personal.name}</h1>
       <div class="contact">${contactItems}</div>
+      ${personal.openTo ? `<div class="open-to">Open to work in ${personal.openTo.join(', ')}</div>` : ''}
     </div>
 
     <div class="section-title">Profile Summary</div>

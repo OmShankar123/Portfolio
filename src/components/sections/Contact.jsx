@@ -13,6 +13,7 @@ export default function Contact() {
       >
         <span className="section-label">06 / Contact</span>
         <h2 className="contact-lead">Have a project or role in mind? Let's talk.</h2>
+        <p className="contact-open">Open to work in {data.personal.openTo.join(', ')}.</p>
         <div>
           <a href={`mailto:${data.personal.email}`} className="contact-email">{data.personal.email}</a>
           <div className="contact-links">

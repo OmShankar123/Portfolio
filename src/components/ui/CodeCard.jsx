@@ -7,7 +7,7 @@ const lines = [
   [['i', '  role'], ['p', ': '], ['s', `"${data.personal.role}"`], ['p', ',']],
   [['i', '  stack'], ['p', ': ['], ['s', '"React"'], ['p', ', '], ['s', '"Next.js"'], ['p', ', '], ['s', '"Node"'], ['p', '],']],
   [['i', '  ai'], ['p', ': ['], ['s', '"Claude"'], ['p', ', '], ['s', '"Antigravity"'], ['p', '],']],
-  [['i', '  openToWork'], ['p', ': '], ['k', 'true'], ['p', ',']],
+  [['i', '  openTo'], ['p', ': ['], ...data.personal.openTo.flatMap((c, i) => [...(i ? [['p', ', ']] : []), ['s', `"${c}"`]]), ['p', '],']],
   [['p', '}']],
 ]
 
